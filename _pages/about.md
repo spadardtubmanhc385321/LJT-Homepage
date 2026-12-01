@@ -23,6 +23,7 @@ Academic Background
   * HKUST NLP Group, supervised by Professor Junxian He
 * **B.Eng.** (2020 - 2024), Shanghai Jiao Tong University
   * Graduated in June 2024
+  * Advised by Professor Junxian He during undergraduate studies
 
 Research Experience
 ======
